@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layanan & Menu - The Vara Room</title>
+<meta name="description" content="Menu kopi, non-kopi, dan makanan The Vara Room. Pesan langsung lewat WhatsApp.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">☕ The Vara Room</a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="layanan.html" class="aktif">Layanan</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Layanan &amp; Menu</h1>
+    <p>Pilih menu favoritmu, lalu pesan lewat WhatsApp</p>
+  </div>
+</div>
+
+<section style="padding-bottom:24px">
+  <div class="container">
+    <div class="cards">
+      <div class="card"><div class="emoji">🍽️</div><h3>Makan di Tempat</h3><p>Nikmati sajian hangat di area indoor atau outdoor.</p></div>
+      <div class="card"><div class="emoji">📱</div><h3>Pesan via WhatsApp</h3><p>Pilih menu di bawah, pesanan tersusun otomatis.</p></div>
+      <div class="card"><div class="emoji">📅</div><h3>Reservasi Meja</h3><p>Untuk diskusi atau acara bersama, hubungi kami lebih dulu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <div class="title"><h2>Menu Kami</h2><p>Tekan “+ Pesan” pada menu yang kamu mau</p></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- Keranjang pesanan: muncul otomatis di pojok bawah layar setelah menekan "+ Pesan" -->
+<div id="keranjang">
+  <b>Pesanan Kamu</b>
+  <div id="daftar"></div>
+  <div id="total"></div>
+  <input type="text" id="namaPemesan" placeholder="Nama / nomor meja">
+  <button class="btn" id="kirimPesanan">Pesan via WhatsApp</button>
+</div>
+
+<footer>© <span id="tahun"></span> The Vara Room. Dibuat dengan ☕ dan cinta.</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
